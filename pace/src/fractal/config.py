@@ -1,0 +1,16 @@
+CHUNK_SIZE = 4 # vom testen her am schnellsten
+NUM_COLS = 1000
+NUM_ROWS = 500
+ZOOM_FACTOR = 3
+TAG_NEXT = 1
+
+MAX_ITER = 255
+ITER_ADD_VAL = -0.75 + 0.136j
+MAX_ESCAPE_VAL = 2
+SQ_MAX_ESCAPE = MAX_ESCAPE_VAL * MAX_ESCAPE_VAL
+
+# Config für Colorpalette
+COLOR1 = (0, 0, 0)
+COLOR2 = (0, 0, 244)
+COLOR3 = (255, 0, 200)
+NUM_COLORS = 256
